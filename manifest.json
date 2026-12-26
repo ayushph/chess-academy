@@ -1,0 +1,19 @@
+{
+  "name": "Chess Academy — Play & Learn",
+  "short_name": "Chess Academy",
+  "description": "A chess game and interactive learning academy for children. Play, learn step by step, solve puzzles and have fun. Works fully offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#5b3cc4",
+  "theme_color": "#5b3cc4",
+  "lang": "en",
+  "categories": ["games", "education", "kids"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
